@@ -1,0 +1,35 @@
+{
+  "id": "shani_wife",
+  "name": "Dhamini (Shani's Wife)",
+  "scale": 0.96,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    272,
+    418
+  ],
+  "rod_head": [
+    320,
+    162
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/shani_wife_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/shani_wife_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

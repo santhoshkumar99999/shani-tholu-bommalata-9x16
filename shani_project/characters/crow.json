@@ -1,0 +1,27 @@
+{
+  "id": "crow",
+  "name": "Shani's Crow Vahana",
+  "scale": 0.72,
+  "pivot": [
+    250,
+    200
+  ],
+  "shoulder_attach": [
+    232,
+    168
+  ],
+  "rod_head": [
+    260,
+    48
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/crow_body.png",
+      "pivot": [
+        250,
+        200
+      ]
+    }
+  ]
+}

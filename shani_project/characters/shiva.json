@@ -1,0 +1,35 @@
+{
+  "id": "shiva",
+  "name": "Lord Shiva",
+  "scale": 1.04,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    262,
+    414
+  ],
+  "rod_head": [
+    320,
+    155
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/shiva_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/shiva_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

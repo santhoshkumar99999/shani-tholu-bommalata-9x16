@@ -1,0 +1,35 @@
+{
+  "id": "shani",
+  "name": "Lord Shani",
+  "scale": 1.02,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    262,
+    414
+  ],
+  "rod_head": [
+    320,
+    125
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/shani_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/shani_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

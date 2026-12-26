@@ -1,0 +1,35 @@
+{
+  "id": "ravana",
+  "name": "Ravana",
+  "scale": 1.06,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    256,
+    414
+  ],
+  "rod_head": [
+    320,
+    108
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/ravana_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/ravana_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

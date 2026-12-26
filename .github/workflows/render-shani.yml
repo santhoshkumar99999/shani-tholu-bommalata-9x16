@@ -1,0 +1,129 @@
+name: Render Lord Shani 9:16 Tholu Bommalata (Telugu 1080x1920 30fps)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: "Frame rate"
+        type: choice
+        options: ["30", "24"]
+        default: "30"
+      preset:
+        description: "x264 master preset"
+        type: choice
+        options: ["medium", "slow", "veryfast"]
+        default: "medium"
+
+permissions:
+  contents: read
+
+jobs:
+  render-segments:
+    name: Render ${{ matrix.batch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - batch: b01
+            shots: "S01,S02,S03"
+          - batch: b02
+            shots: "S04,S05,S06"
+          - batch: b03
+            shots: "S07,S08,S09"
+          - batch: b04
+            shots: "S10,S11,S12"
+          - batch: b05
+            shots: "S13,S14,S15"
+          - batch: b06
+            shots: "S16,S17,S18"
+          - batch: b07
+            shots: "S19,S20,S21"
+          - batch: b08
+            shots: "S22,S23,S24"
+          - batch: b09
+            shots: "S25,S26"
+          - batch: b10
+            shots: "S27,S28,S29"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg libgl1 libegl1 libfontconfig1 libglx0 libx11-6
+          python -m pip install --upgrade pip
+          python -m pip install skia-python==144.1 "numpy>=2" "Pillow>=11"
+      - name: Render assigned vertical 9:16 shots
+        run: |
+          FPS="${{ github.event.inputs.fps || '30' }}"
+          python scripts/render_shani.py --shot "${{ matrix.shots }}" --width 1080 --height 1920 --fps "$FPS" --preset veryfast --crf 18
+      - name: Upload rendered shot segments
+        uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.batch }}
+          retention-days: 3
+          if-no-files-found: error
+          path: shani_project/cache/*.mp4
+
+  assemble-final:
+    name: Assemble Master 9:16 Telugu Subtitled MP4
+    needs: render-segments
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg, Telugu Noto fonts, and Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-core fontconfig libgl1 libegl1 libfontconfig1 libglx0 libx11-6
+          sudo fc-cache -fv
+          echo "Available Telugu fonts:"
+          fc-list : family | grep -i telugu || true
+          python -m pip install --upgrade pip
+          python -m pip install skia-python==144.1 "numpy>=2" "Pillow>=11"
+      - name: Download all rendered shot segments
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-b*
+          merge-multiple: true
+          path: shani_project/cache
+      - name: Ensure Telugu font matches installed Noto font
+        run: |
+          if fc-list : family | grep -q "Noto Serif Telugu"; then
+            echo "Using Noto Serif Telugu"
+          else
+            echo "Falling back to Noto Sans Telugu"
+            sed -i 's/Noto Serif Telugu/Noto Sans Telugu/g' shani_project/final/captions.ass
+          fi
+      - name: Concatenate, mux mixed audio, and burn Telugu safe-zone subtitles
+        run: |
+          FPS="${{ github.event.inputs.fps || '30' }}"
+          PRESET="${{ github.event.inputs.preset || 'medium' }}"
+          python scripts/render_shani.py --assemble-only --width 1080 --height 1920 --fps "$FPS" --preset "$PRESET" --crf 18 --mix-file shani_project/audio/mixed_audio.m4a
+      - name: Verify final MP4 with ffprobe
+        run: |
+          ls -lh shani_project/final/
+          cat shani_project/final/film.qc.json
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,avg_frame_rate,sample_rate shani_project/final/shani_shadow_puppet_9x16.mp4
+      - name: Upload final Lord Shani 9:16 video artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: shani-shadow-puppet-9x16-final
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            shani_project/final/shani_shadow_puppet_9x16.mp4
+            shani_project/final/raw_puppet_video.mp4
+            shani_project/final/captions.ass
+            shani_project/final/captions.srt
+            shani_project/final/storyboard.jpg
+            shani_project/final/film.qc.json

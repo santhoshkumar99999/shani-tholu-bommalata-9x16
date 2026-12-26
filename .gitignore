@@ -1,0 +1,9 @@
+# Ignore large intermediate WAVs and local video caches
+audio/voice_master.wav
+audio/voice_master_norm.wav
+shani_project/audio/score_shani.wav
+shani_project/cache/
+shani_project/final/*.mp4
+__pycache__/
+*.pyc
+.DS_Store

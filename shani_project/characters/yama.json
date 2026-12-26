@@ -1,0 +1,35 @@
+{
+  "id": "yama",
+  "name": "Lord Yama",
+  "scale": 1.02,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    262,
+    414
+  ],
+  "rod_head": [
+    320,
+    128
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/yama_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/yama_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

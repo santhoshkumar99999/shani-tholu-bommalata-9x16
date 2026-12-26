@@ -1,0 +1,16 @@
+{
+  "shani": "characters/shani.json",
+  "shani_child": "characters/shani_child.json",
+  "surya": "characters/surya.json",
+  "samjna": "characters/samjna.json",
+  "chhaya": "characters/chhaya.json",
+  "shani_wife": "characters/shani_wife.json",
+  "shiva": "characters/shiva.json",
+  "hanuman": "characters/hanuman.json",
+  "ravana": "characters/ravana.json",
+  "yama": "characters/yama.json",
+  "vikramaditya": "characters/vikramaditya.json",
+  "crow": "characters/crow.json",
+  "shani_shila": "characters/shani_shila.json",
+  "saturn_planet": "characters/saturn_planet.json"
+}

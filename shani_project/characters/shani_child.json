@@ -1,0 +1,35 @@
+{
+  "id": "shani_child",
+  "name": "Young Shani",
+  "scale": 0.82,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    274,
+    468
+  ],
+  "rod_head": [
+    320,
+    232
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/shani_child_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/shani_child_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

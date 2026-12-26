@@ -1,0 +1,35 @@
+{
+  "id": "surya",
+  "name": "Lord Surya",
+  "scale": 1.04,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    262,
+    414
+  ],
+  "rod_head": [
+    320,
+    108
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/surya_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/surya_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

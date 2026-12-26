@@ -1,0 +1,35 @@
+{
+  "id": "vikramaditya",
+  "name": "King Vikramaditya",
+  "scale": 1.02,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    262,
+    414
+  ],
+  "rod_head": [
+    320,
+    126
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/vikramaditya_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/vikramaditya_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hanuman",
+  "name": "Lord Hanuman",
+  "scale": 1.05,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    260,
+    414
+  ],
+  "rod_head": [
+    320,
+    128
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/hanuman_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/hanuman_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

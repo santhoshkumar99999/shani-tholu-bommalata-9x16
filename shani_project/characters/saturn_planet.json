@@ -1,0 +1,27 @@
+{
+  "id": "saturn_planet",
+  "name": "Shani Graha (Saturn)",
+  "scale": 1.0,
+  "pivot": [
+    360,
+    260
+  ],
+  "shoulder_attach": [
+    360,
+    260
+  ],
+  "rod_head": [
+    360,
+    120
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/saturn_planet_body.png",
+      "pivot": [
+        360,
+        260
+      ]
+    }
+  ]
+}

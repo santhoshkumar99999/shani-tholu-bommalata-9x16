@@ -1,0 +1,35 @@
+{
+  "id": "chhaya",
+  "name": "Goddess Chhaya",
+  "scale": 0.96,
+  "pivot": [
+    320,
+    845
+  ],
+  "shoulder_attach": [
+    272,
+    418
+  ],
+  "rod_head": [
+    320,
+    168
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/chhaya_body.png",
+      "pivot": [
+        320,
+        845
+      ]
+    },
+    {
+      "id": "front_arm",
+      "file": "puppets/chhaya_arm.png",
+      "pivot": [
+        80,
+        80
+      ]
+    }
+  ]
+}

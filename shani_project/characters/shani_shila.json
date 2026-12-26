@@ -1,0 +1,27 @@
+{
+  "id": "shani_shila",
+  "name": "Sacred Shani Shila Shrine",
+  "scale": 1.0,
+  "pivot": [
+    280,
+    620
+  ],
+  "shoulder_attach": [
+    280,
+    326
+  ],
+  "rod_head": [
+    280,
+    182
+  ],
+  "layers": [
+    {
+      "id": "body",
+      "file": "puppets/shani_shila_body.png",
+      "pivot": [
+        280,
+        620
+      ]
+    }
+  ]
+}

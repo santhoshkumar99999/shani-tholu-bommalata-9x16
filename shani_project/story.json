@@ -1,0 +1,1488 @@
+{
+  "title": "Lord Shani — Telugu Tholu Bommalata 9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 390.986,
+  "edit_flash_sec": 257.55,
+  "shots": [
+    {
+      "shot_id": "S01",
+      "start": 0.0,
+      "end": 10.2,
+      "duration": 10.2,
+      "bg_file": "bg/bg_01_hook.png",
+      "mood": "prophecy",
+      "characters": [
+        "shani_shila"
+      ],
+      "blocking": {
+        "shani_shila": {
+          "x": 540,
+          "y": 1345,
+          "facing": 1,
+          "scale": 1.05
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 900,
+          "count": 28
+        },
+        {
+          "name": "dust",
+          "count": 24
+        }
+      ],
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "note": "Opening hook: black stone shrine with oil pouring & glowing diya"
+    },
+    {
+      "shot_id": "S02",
+      "start": 10.2,
+      "end": 22.9,
+      "duration": 12.7,
+      "bg_file": "bg/bg_01_hook.png",
+      "mood": "prophecy",
+      "characters": [
+        "shani",
+        "crow"
+      ],
+      "blocking": {
+        "shani": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "crow": {
+          "x": 270,
+          "y": 640,
+          "facing": 1,
+          "scale": 0.65
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "mist",
+          "x": 540,
+          "y": 1080,
+          "count": 10
+        },
+        {
+          "name": "dust",
+          "count": 26
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "The one deity people pray to keep away — His name is Shani"
+    },
+    {
+      "shot_id": "S03",
+      "start": 22.9,
+      "end": 35.6,
+      "duration": 12.7,
+      "bg_file": "bg/bg_04_conflict.png",
+      "mood": "conflict",
+      "characters": [
+        "ravana",
+        "shani"
+      ],
+      "blocking": {
+        "ravana": {
+          "x": 310,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.88
+        },
+        "shani": {
+          "x": 775,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.96
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "sparks",
+          "x": 540,
+          "y": 820,
+          "count": 26
+        },
+        {
+          "name": "lightning",
+          "count": 1
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Even Ravana who conquered heaven feared Shani's gaze"
+    },
+    {
+      "shot_id": "S04",
+      "start": 35.6,
+      "end": 48.6,
+      "duration": 13.0,
+      "bg_file": "bg/bg_03_chhaya.png",
+      "mood": "pathos",
+      "characters": [
+        "shani_child"
+      ],
+      "blocking": {
+        "shani_child": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 1.04
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "dust",
+          "count": 30
+        },
+        {
+          "name": "mist",
+          "x": 540,
+          "y": 1100,
+          "count": 8
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Pause at 00:38.5 -> lonely child even his own father rejected"
+    },
+    {
+      "shot_id": "S05",
+      "start": 48.6,
+      "end": 64.2,
+      "duration": 15.6,
+      "bg_file": "bg/bg_02_surya.png",
+      "mood": "divine",
+      "characters": [
+        "surya",
+        "samjna"
+      ],
+      "blocking": {
+        "surya": {
+          "x": 360,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "samjna": {
+          "x": 745,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.92
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 760,
+          "count": 32
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Lord Surya radiant in gold & goddess Samjna"
+    },
+    {
+      "shot_id": "S06",
+      "start": 64.2,
+      "end": 80.5,
+      "duration": 16.3,
+      "bg_file": "bg/bg_02_surya.png",
+      "mood": "conflict",
+      "characters": [
+        "surya",
+        "samjna"
+      ],
+      "blocking": {
+        "surya": {
+          "x": 350,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.98
+        },
+        "samjna": {
+          "x": 765,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.88
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "fire",
+          "x": 350,
+          "y": 760,
+          "count": 30
+        },
+        {
+          "name": "sparks",
+          "x": 540,
+          "y": 720,
+          "count": 20
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Surya's blazing heat burns Samjna's eyes and skin"
+    },
+    {
+      "shot_id": "S07",
+      "start": 80.5,
+      "end": 94.3,
+      "duration": 13.8,
+      "bg_file": "bg/bg_03_chhaya.png",
+      "mood": "prophecy",
+      "characters": [
+        "samjna",
+        "chhaya"
+      ],
+      "blocking": {
+        "samjna": {
+          "x": 335,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.92
+        },
+        "chhaya": {
+          "x": 755,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.92
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "mist",
+          "x": 540,
+          "y": 980,
+          "count": 12
+        },
+        {
+          "name": "dust",
+          "count": 28
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Samjna breathes life into her own shadow — Chhaya"
+    },
+    {
+      "shot_id": "S08",
+      "start": 94.3,
+      "end": 107.6,
+      "duration": 13.3,
+      "bg_file": "bg/bg_02_surya.png",
+      "mood": "divine",
+      "characters": [
+        "surya",
+        "chhaya"
+      ],
+      "blocking": {
+        "surya": {
+          "x": 355,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "chhaya": {
+          "x": 745,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.92
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 780,
+          "count": 26
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Even Surya who sees all cannot recognize the swap"
+    },
+    {
+      "shot_id": "S09",
+      "start": 107.6,
+      "end": 123.0,
+      "duration": 15.4,
+      "bg_file": "bg/bg_03_chhaya.png",
+      "mood": "pathos",
+      "characters": [
+        "chhaya",
+        "shani_child"
+      ],
+      "blocking": {
+        "chhaya": {
+          "x": 450,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "shani_child": {
+          "x": 725,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.78
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "dust",
+          "count": 28
+        },
+        {
+          "name": "gold",
+          "x": 725,
+          "y": 880,
+          "count": 16
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Harsh tapas in blazing sun; child Shani born dark as Amavasya"
+    },
+    {
+      "shot_id": "S10",
+      "start": 123.0,
+      "end": 134.5,
+      "duration": 11.5,
+      "bg_file": "bg/bg_03_chhaya.png",
+      "mood": "pathos",
+      "characters": [
+        "surya",
+        "shani_child"
+      ],
+      "blocking": {
+        "surya": {
+          "x": 325,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.96
+        },
+        "shani_child": {
+          "x": 730,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.84
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "mist",
+          "x": 540,
+          "y": 1060,
+          "count": 10
+        },
+        {
+          "name": "dust",
+          "count": 24
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Surya rejects the newborn son — 'He is not my child!'"
+    },
+    {
+      "shot_id": "S11",
+      "start": 134.5,
+      "end": 150.0,
+      "duration": 15.5,
+      "bg_file": "bg/bg_04_conflict.png",
+      "mood": "conflict",
+      "characters": [
+        "yama",
+        "chhaya"
+      ],
+      "blocking": {
+        "yama": {
+          "x": 315,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "chhaya": {
+          "x": 765,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.92
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "lightning",
+          "count": 1
+        },
+        {
+          "name": "sparks",
+          "x": 540,
+          "y": 780,
+          "count": 28
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Yama raises his foot in anger; Chhaya curses him"
+    },
+    {
+      "shot_id": "S12",
+      "start": 150.0,
+      "end": 163.5,
+      "duration": 13.5,
+      "bg_file": "bg/bg_02_surya.png",
+      "mood": "conflict",
+      "characters": [
+        "surya",
+        "chhaya"
+      ],
+      "blocking": {
+        "surya": {
+          "x": 335,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.96
+        },
+        "chhaya": {
+          "x": 755,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.9
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "fire",
+          "x": 335,
+          "y": 760,
+          "count": 20
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Surya confronts Chhaya; the truth emerges"
+    },
+    {
+      "shot_id": "S13",
+      "start": 163.5,
+      "end": 182.6,
+      "duration": 19.1,
+      "bg_file": "bg/bg_02_surya.png",
+      "mood": "divine",
+      "characters": [
+        "surya",
+        "samjna"
+      ],
+      "blocking": {
+        "surya": {
+          "x": 360,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.96
+        },
+        "samjna": {
+          "x": 745,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.92
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 720,
+          "count": 38
+        },
+        {
+          "name": "shockwave",
+          "x": 360,
+          "y": 640,
+          "count": 1
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Vishwakarma trims Surya's heat into Chakra, Trishul & Shula"
+    },
+    {
+      "shot_id": "S14",
+      "start": 182.6,
+      "end": 193.8,
+      "duration": 11.2,
+      "bg_file": "bg/bg_03_chhaya.png",
+      "mood": "pathos",
+      "characters": [
+        "shani_child"
+      ],
+      "blocking": {
+        "shani_child": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.96
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "dust",
+          "count": 30
+        },
+        {
+          "name": "mist",
+          "x": 540,
+          "y": 1100,
+          "count": 10
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Happy ending for all — except Shani (sigh pause at 03:13.2)"
+    },
+    {
+      "shot_id": "S15",
+      "start": 193.8,
+      "end": 208.9,
+      "duration": 15.1,
+      "bg_file": "bg/bg_05_kashi.png",
+      "mood": "divine",
+      "characters": [
+        "shani",
+        "shiva"
+      ],
+      "blocking": {
+        "shani": {
+          "x": 350,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.92
+        },
+        "shiva": {
+          "x": 745,
+          "y": 1350,
+          "facing": -1,
+          "scale": 1.0
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 745,
+          "y": 680,
+          "count": 34
+        },
+        {
+          "name": "petals",
+          "x": 540,
+          "y": 240,
+          "count": 20
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Shani meditates in Kashi; Lord Shiva appears before him"
+    },
+    {
+      "shot_id": "S16",
+      "start": 208.9,
+      "end": 221.8,
+      "duration": 12.9,
+      "bg_file": "bg/bg_05_kashi.png",
+      "mood": "divine",
+      "characters": [
+        "shiva",
+        "shani"
+      ],
+      "blocking": {
+        "shiva": {
+          "x": 360,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.98
+        },
+        "shani": {
+          "x": 745,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "shockwave",
+          "x": 540,
+          "y": 720,
+          "count": 1
+        },
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 760,
+          "count": 36
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Shiva grants justice: Karma Phala Nyayadheesha"
+    },
+    {
+      "shot_id": "S17",
+      "start": 221.8,
+      "end": 240.2,
+      "duration": 18.4,
+      "bg_file": "bg/bg_01_hook.png",
+      "mood": "prophecy",
+      "characters": [
+        "shani",
+        "crow"
+      ],
+      "blocking": {
+        "shani": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 1.04
+        },
+        "crow": {
+          "x": 270,
+          "y": 635,
+          "facing": 1,
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 720,
+          "count": 28
+        },
+        {
+          "name": "dust",
+          "count": 28
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Elevated to Navagrahas on crow vahana — Shanaishchara (pause 04:00)"
+    },
+    {
+      "shot_id": "S18",
+      "start": 240.2,
+      "end": 249.6,
+      "duration": 9.4,
+      "bg_file": "bg/bg_06_curse.png",
+      "mood": "pathos",
+      "characters": [
+        "shani",
+        "shani_wife"
+      ],
+      "blocking": {
+        "shani": {
+          "x": 335,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "shani_wife": {
+          "x": 755,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.94
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "petals",
+          "x": 540,
+          "y": 240,
+          "count": 22
+        },
+        {
+          "name": "dust",
+          "count": 20
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Shani deep in meditation; his adorned wife approaches"
+    },
+    {
+      "shot_id": "S19",
+      "start": 249.6,
+      "end": 257.55,
+      "duration": 7.95,
+      "bg_file": "bg/bg_06_curse.png",
+      "mood": "conflict",
+      "characters": [
+        "shani",
+        "shani_wife"
+      ],
+      "blocking": {
+        "shani": {
+          "x": 325,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "shani_wife": {
+          "x": 735,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "sparks",
+          "x": 700,
+          "y": 720,
+          "count": 26
+        },
+        {
+          "name": "lightning",
+          "count": 1
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "lightning_hard_cut",
+      "note": "Wife's curse! EXACT lightning-flash hard cut at 04:17.55"
+    },
+    {
+      "shot_id": "S20",
+      "start": 257.55,
+      "end": 270.9,
+      "duration": 13.35,
+      "bg_file": "bg/bg_07_hanuman.png",
+      "mood": "conflict",
+      "characters": [
+        "hanuman",
+        "shani"
+      ],
+      "blocking": {
+        "hanuman": {
+          "x": 350,
+          "y": 1350,
+          "facing": 1,
+          "scale": 1.0
+        },
+        "shani": {
+          "x": 775,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.9
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "lightning",
+          "count": 1
+        },
+        {
+          "name": "fire",
+          "x": 540,
+          "y": 820,
+          "count": 32
+        },
+        {
+          "name": "shockwave",
+          "x": 540,
+          "y": 820,
+          "count": 1
+        }
+      ],
+      "transition_in": "lightning_flash",
+      "transition_out": "dissolve",
+      "note": "Hanuman binds Shani with tail across Ramasetu stones!"
+    },
+    {
+      "shot_id": "S21",
+      "start": 270.9,
+      "end": 281.8,
+      "duration": 10.9,
+      "bg_file": "bg/bg_07_hanuman.png",
+      "mood": "divine",
+      "characters": [
+        "hanuman",
+        "shani"
+      ],
+      "blocking": {
+        "hanuman": {
+          "x": 355,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.98
+        },
+        "shani": {
+          "x": 745,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.94
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 780,
+          "count": 30
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Hanuman offers soothing oil; Shani gives eternal vow"
+    },
+    {
+      "shot_id": "S22",
+      "start": 281.8,
+      "end": 289.2,
+      "duration": 7.4,
+      "bg_file": "bg/bg_01_hook.png",
+      "mood": "divine",
+      "characters": [
+        "shani_shila",
+        "hanuman"
+      ],
+      "blocking": {
+        "shani_shila": {
+          "x": 360,
+          "y": 1345,
+          "facing": 1,
+          "scale": 0.88
+        },
+        "hanuman": {
+          "x": 760,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.9
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 360,
+          "y": 860,
+          "count": 24
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Saturday oil offering & Hanuman worship for protection"
+    },
+    {
+      "shot_id": "S23",
+      "start": 289.2,
+      "end": 305.4,
+      "duration": 16.2,
+      "bg_file": "bg/bg_08_ujjain.png",
+      "mood": "divine",
+      "characters": [
+        "vikramaditya"
+      ],
+      "blocking": {
+        "vikramaditya": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 1.02
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 740,
+          "count": 28
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Proud King Vikramaditya in Ujjain court (pause 04:59.9)"
+    },
+    {
+      "shot_id": "S24",
+      "start": 305.4,
+      "end": 320.2,
+      "duration": 14.8,
+      "bg_file": "bg/bg_08_ujjain.png",
+      "mood": "conflict",
+      "characters": [
+        "vikramaditya",
+        "shani"
+      ],
+      "blocking": {
+        "vikramaditya": {
+          "x": 330,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "shani": {
+          "x": 755,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.96
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "sparks",
+          "x": 540,
+          "y": 760,
+          "count": 24
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Vikramaditya mocks Shani; fortune turns upside down"
+    },
+    {
+      "shot_id": "S25",
+      "start": 320.2,
+      "end": 338.3,
+      "duration": 18.1,
+      "bg_file": "bg/bg_09_hardship.png",
+      "mood": "pathos",
+      "characters": [
+        "vikramaditya"
+      ],
+      "blocking": {
+        "vikramaditya": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "dust",
+          "count": 30
+        },
+        {
+          "name": "mist",
+          "x": 540,
+          "y": 1100,
+          "count": 10
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Falsely accused; 7.5 years turning the oil press (Sade Sati)"
+    },
+    {
+      "shot_id": "S26",
+      "start": 338.3,
+      "end": 349.6,
+      "duration": 11.3,
+      "bg_file": "bg/bg_09_hardship.png",
+      "mood": "divine",
+      "characters": [
+        "vikramaditya"
+      ],
+      "blocking": {
+        "vikramaditya": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.98
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 780,
+          "count": 38
+        },
+        {
+          "name": "petals",
+          "x": 540,
+          "y": 280,
+          "count": 22
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Sings so sweetly city lamps light themselves!"
+    },
+    {
+      "shot_id": "S27",
+      "start": 349.6,
+      "end": 365.0,
+      "duration": 15.4,
+      "bg_file": "bg/bg_08_ujjain.png",
+      "mood": "divine",
+      "characters": [
+        "vikramaditya",
+        "shani"
+      ],
+      "blocking": {
+        "vikramaditya": {
+          "x": 335,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "shani": {
+          "x": 755,
+          "y": 1350,
+          "facing": -1,
+          "scale": 0.96
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 740,
+          "count": 36
+        },
+        {
+          "name": "shockwave",
+          "x": 540,
+          "y": 740,
+          "count": 1
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Selfless prayer moves Shani; limbs & kingdom restored"
+    },
+    {
+      "shot_id": "S28",
+      "start": 365.0,
+      "end": 380.6,
+      "duration": 15.6,
+      "bg_file": "bg/bg_10_cosmic.png",
+      "mood": "prophecy",
+      "characters": [
+        "saturn_planet"
+      ],
+      "blocking": {
+        "saturn_planet": {
+          "x": 540,
+          "y": 820,
+          "facing": 1,
+          "scale": 1.08
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.055
+        ],
+        "to": [
+          540,
+          948,
+          1.0
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 820,
+          "count": 26
+        },
+        {
+          "name": "dust",
+          "count": 28
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "note": "Faint golden star Saturn — slowest planet, 29.5 yrs orbit"
+    },
+    {
+      "shot_id": "S29",
+      "start": 380.6,
+      "end": 390.986,
+      "duration": 10.386,
+      "bg_file": "bg/bg_10_cosmic.png",
+      "mood": "prophecy",
+      "characters": [
+        "saturn_planet",
+        "shani"
+      ],
+      "blocking": {
+        "saturn_planet": {
+          "x": 540,
+          "y": 700,
+          "facing": 1,
+          "scale": 0.86
+        },
+        "shani": {
+          "x": 540,
+          "y": 1350,
+          "facing": 1,
+          "scale": 0.88
+        }
+      },
+      "camera": {
+        "from": [
+          540,
+          960,
+          1.0
+        ],
+        "to": [
+          540,
+          948,
+          1.07
+        ]
+      },
+      "effects": [
+        {
+          "name": "gold",
+          "x": 540,
+          "y": 720,
+          "count": 32
+        },
+        {
+          "name": "dust",
+          "count": 30
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "curtain_close",
+      "note": "Shanaishchara finale + 1.5s hold & crimson curtain close!"
+    }
+  ]
+}
